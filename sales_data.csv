@@ -1,0 +1,9 @@
+Order_ID,Date,Region,Customer,Product,Quantity,Price,Cost
+1001,2025-01-05,North,Ravi,Laptop,2,50000,42000
+1002,2025-01-07,South,Priya,Mobile,5,20000,15000
+1003,2025-01-10,East,Amit,Tablet,3,15000,10000
+1004,2025-02-01,West,Sneha,Laptop,1,50000,42000
+1005,2025-02-03,North,Rahul,Mobile,4,20000,15000
+1006,2025-02-15,South,Anjali,Tablet,2,15000,10000
+1007,2025-03-01,East,Ravi,Laptop,1,50000,42000
+1008,2025-03-05,West,Priya,Mobile,6,20000,15000
